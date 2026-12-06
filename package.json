@@ -3,6 +3,6 @@
     "lint": "eslint internal/vv/assets/app.js"
   },
   "devDependencies": {
-    "eslint": "^8.30.0"
+    "eslint": "^10.16.0"
   }
 }
